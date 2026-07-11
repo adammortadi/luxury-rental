@@ -1021,6 +1021,52 @@ a {
   background: #050505;
 }
 
+.dev-container {
+  max-width: 1000px;
+  width: 100%;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 80px;
+  align-items: center;
+}
+
+.dev-info {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.dev-number {
+  font-size: 0.85rem;
+  letter-spacing: 0.15em;
+  color: var(--accent);
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.dev-name {
+  font-size: 2.8rem;
+  font-weight: 800;
+  margin: 0;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+.dev-bio {
+  font-size: 1.05rem;
+  line-height: 1.65;
+  color: var(--muted);
+  margin: 8px 0 0 0;
+  max-width: 440px;
+}
+
+.dev-grid-wrapper {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
 .main {
   display: flex;
   flex-direction: column;
@@ -1165,5 +1211,19 @@ a {
 
 .card4:hover .discord {
   fill: white;
+}
+
+@media (max-width: 768px) {
+  .dev-container {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    text-align: center;
+  }
+  .dev-bio {
+    margin: 8px auto 0;
+  }
+  .dev-grid-wrapper {
+    justify-content: center;
+  }
 }
 
