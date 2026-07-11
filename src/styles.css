@@ -1021,213 +1021,141 @@ a {
   background: #050505;
 }
 
-.parent {
-  width: 290px;
-  height: 380px;
-  perspective: 1000px;
-}
-
-.card {
-  height: 100%;
-  border-radius: 50px;
-  background-color: var(--accent); 
-  background: linear-gradient(to bottom, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.6) 100%), url("/9f582608-db44-4eab-90c6-53844a16c1f4.jpg"), var(--accent);
-  background-size: cover;
-  background-position: center;
-  overflow: hidden;
-  transition: all 0.5s ease-in-out;
-  transform-style: preserve-3d;
-  box-shadow: rgba(0, 0, 0, 0.4) 30px 50px 25px -40px, rgba(0, 0, 0, 0.2) 0px 25px 30px -5px;
-}
-
-.glass {
-  transform-style: preserve-3d;
-  position: absolute;
-  inset: 8px;
-  border-radius: 55px;
-  border-top-right-radius: 100%;
-  background: linear-gradient(0deg, rgba(255, 255, 255, 0.05) 0%, rgba(255, 255, 255, 0.15) 100%);
-  backdrop-filter: blur(2px);
-  transform: translate3d(0px, 0px, 25px);
-  border-left: 1px solid rgba(255, 255, 255, 0.2);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
-  transition: all 0.5s ease-in-out;
-}
-
-.content {
-  padding: 180px 30px 0px 30px;
-  transform: translate3d(0, 0, 26px);
-}
-
-.content .title {
-  display: block;
-  color: #fff;
-  font-weight: 900;
-  font-size: 1.3rem;
-  line-height: 1.1;
-  text-shadow: 0 2px 8px rgba(0,0,0,0.8);
-}
-
-.content .text {
-  display: block;
-  color: rgba(255, 255, 255, 0.9);
-  font-size: 15px;
-  margin-top: 20px;
-  text-shadow: 0 1px 2px rgba(0,0,0,0.5);
-}
-
-.bottom {
-  padding: 10px 12px;
-  transform-style: preserve-3d;
-  position: absolute;
-  bottom: 20px;
-  left: 20px;
-  right: 20px;
+.main {
   display: flex;
-  align-items: center;
-  justify-content: space-between;
-  transform: translate3d(0, 0, 26px);
+  flex-direction: column;
+  gap: 0.5em;
 }
 
-.bottom .view-more {
+.up {
   display: flex;
-  align-items: center;
-  transition: all 0.2s ease-in-out;
+  flex-direction: row;
+  gap: 0.5em;
 }
 
-.bottom .view-more:hover {
-  transform: translate3d(0, 0, 10px);
+.down {
+  display: flex;
+  flex-direction: row;
+  gap: 0.5em;
 }
 
-.bottom .view-more .view-more-button {
-  background: none;
+.card1 {
+  width: 90px;
+  height: 90px;
+  outline: none;
   border: none;
-  color: #fff;
-  font-weight: bolder;
-  font-size: 12px;
-  cursor: pointer;
-}
-
-.bottom .view-more .svg {
-  fill: none;
-  stroke: #fff;
-  stroke-width: 3px;
-  max-height: 15px;
-}
-
-.bottom .social-buttons-container {
-  display: flex;
-  gap: 10px;
-  transform-style: preserve-3d;
-}
-
-.bottom .social-buttons-container .social-button {
-  width: 30px;
-  aspect-ratio: 1;
-  padding: 5px;
-  background: rgb(255, 255, 255);
-  border-radius: 50%;
-  border: none;
-  display: grid;
-  place-content: center;
-  box-shadow: rgba(0, 0, 0, 0.5) 0px 7px 5px -5px;
-  transition: all 0.3s ease;
+  background: white;
+  border-radius: 90px 5px 5px 5px;
+  box-shadow: rgba(50, 50, 93, 0.25) 0px 2px 5px -1px,
+    rgba(0, 0, 0, 0.3) 0px 1px 3px -1px;
+  transition: 0.2s ease-in-out;
+  display: inline-block;
   text-decoration: none;
 }
 
-.bottom .social-buttons-container .social-button .svg {
-  width: 15px;
-  fill: var(--accent);
+.whatsapp {
+  margin-top: 1.5em;
+  margin-left: 1.2em;
+  fill: #00ff00;
 }
 
-.bottom .social-buttons-container .social-button:hover {
-  background: black;
+.card2 {
+  width: 90px;
+  height: 90px;
+  outline: none;
+  border: none;
+  background: white;
+  border-radius: 5px 90px 5px 5px;
+  box-shadow: rgba(50, 50, 93, 0.25) 0px 2px 5px -1px,
+    rgba(0, 0, 0, 0.3) 0px 1px 3px -1px;
+  transition: 0.2s ease-in-out;
+  display: inline-block;
+  text-decoration: none;
 }
 
-.bottom .social-buttons-container .social-button:hover .svg {
+.linkedin {
+  margin-top: 1.5em;
+  margin-left: -0.9em;
+  fill: #0077b5;
+}
+
+.card3 {
+  width: 90px;
+  height: 90px;
+  outline: none;
+  border: none;
+  background: white;
+  border-radius: 5px 5px 5px 90px;
+  box-shadow: rgba(50, 50, 93, 0.25) 0px 2px 5px -1px,
+    rgba(0, 0, 0, 0.3) 0px 1px 3px -1px;
+  transition: 0.2s ease-in-out;
+  display: inline-block;
+  text-decoration: none;
+}
+
+.github {
+  margin-top: -0.6em;
+  margin-left: 1.2em;
+  fill: #181717;
+}
+
+.card4 {
+  width: 90px;
+  height: 90px;
+  outline: none;
+  border: none;
+  background: white;
+  border-radius: 5px 5px 90px 5px;
+  box-shadow: rgba(50, 50, 93, 0.25) 0px 2px 5px -1px,
+    rgba(0, 0, 0, 0.3) 0px 1px 3px -1px;
+  transition: 0.2s ease-in-out;
+  display: inline-block;
+  text-decoration: none;
+}
+
+.discord {
+  margin-top: -0.9em;
+  margin-left: -1.2em;
+  fill: #8c9eff;
+}
+
+.card1:hover {
+  cursor: pointer;
+  scale: 1.1;
+  background-color: #00ff00;
+}
+
+.card1:hover .whatsapp {
   fill: white;
 }
 
-.logo {
-  position: absolute;
-  right: 0;
-  top: 0;
-  transform-style: preserve-3d;
+.card2:hover {
+  cursor: pointer;
+  scale: 1.1;
+  background-color: #0077b5;
 }
 
-.logo .circle {
-  display: block;
-  position: absolute;
-  aspect-ratio: 1;
-  border-radius: 50%;
-  top: 0;
-  right: 0;
-  box-shadow: rgba(100, 100, 111, 0.2) -10px 10px 20px 0px;
-  backdrop-filter: blur(5px);
-  background: rgba(255, 255, 255, 0.1);
-  transition: all 0.5s ease-in-out;
+.card2:hover .linkedin {
+  fill: white;
 }
 
-.logo .circle1 { width: 170px; transform: translate3d(0, 0, 20px); top: 8px; right: 8px; }
-.logo .circle2 { width: 140px; transform: translate3d(0, 0, 40px); top: 10px; right: 10px; transition-delay: 0.1s; }
-.logo .circle3 { width: 110px; transform: translate3d(0, 0, 60px); top: 17px; right: 17px; transition-delay: 0.2s; }
-.logo .circle4 { width: 80px; transform: translate3d(0, 0, 80px); top: 23px; right: 23px; transition-delay: 0.3s; }
-.logo .circle5 { 
-  width: 50px; transform: translate3d(0, 0, 100px); top: 30px; right: 30px; 
-  display: grid; place-content: center; transition-delay: 0.4s; 
-  background: #fff;
+.card3:hover {
+  cursor: pointer;
+  scale: 1.1;
+  background-color: black;
 }
 
-.logo .circle5 .svg { width: 20px; fill: var(--accent); }
-
-.parent:hover .card {
-  transform: rotate3d(1, 1, 0, 30deg);
-  box-shadow: rgba(0, 0, 0, 0.3) 30px 50px 25px -40px, rgba(0, 0, 0, 0.1) 0px 25px 30px 0px;
+.card3:hover .github {
+  fill: white;
 }
 
-.parent:hover .logo .circle2 { transform: translate3d(0, 0, 60px); }
-.parent:hover .logo .circle3 { transform: translate3d(0, 0, 80px); }
-.parent:hover .logo .circle4 { transform: translate3d(0, 0, 100px); }
-.parent:hover .logo .circle5 { transform: translate3d(0, 0, 120px); }
-
-
-/* Responsive Fixes for Developer Section */
-@media (max-width: 768px) {
-  .dev-section {
-    padding: 60px 20px;
-  }
-  .parent {
-    width: 280px;
-    height: 360px;
-  }
+.card4:hover {
+  cursor: pointer;
+  scale: 1.1;
+  background-color: #8c9eff;
 }
 
-@media (max-width: 480px) {
-  .dev-section {
-    padding: 40px 15px;
-  }
-  .parent {
-    width: 260px;
-    height: 340px;
-  }
-  .content {
-    padding: 70px 20px 0px 20px;
-  }
-  .content .title {
-    font-size: 18px;
-  }
-  .content .text {
-    font-size: 13px;
-    margin-top: 12px;
-  }
-}
-
-
-/* Developer Profile Picture */
-.dev-pic {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  border-radius: 50%;
+.card4:hover .discord {
+  fill: white;
 }
 
